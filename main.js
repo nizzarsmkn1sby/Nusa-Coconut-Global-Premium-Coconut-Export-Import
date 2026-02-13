@@ -4,6 +4,9 @@
 
 document.addEventListener('DOMContentLoaded', () => {
     const header = document.getElementById('header');
+    const mobileToggle = document.getElementById('mobile-toggle');
+    const navMenu = document.getElementById('nav-menu');
+    const navLinks = document.querySelectorAll('#nav-menu a');
 
     // Header scroll effect
     window.addEventListener('scroll', () => {
@@ -14,6 +17,15 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+    // Mobile menu toggle
+    if (mobileToggle) {
+        mobileToggle.addEventListener('click', () => {
+            mobileToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+            document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+        });
+    }
+
     // Smooth scroll for navigation links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
@@ -21,10 +33,21 @@ document.addEventListener('DOMContentLoaded', () => {
             const targetId = this.getAttribute('href');
             if (targetId === '#') return;
             
+            // Close mobile menu if open
+            if (navMenu.classList.contains('active')) {
+                mobileToggle.classList.remove('active');
+                navMenu.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+
             const targetElement = document.querySelector(targetId);
             if (targetElement) {
+                const headerOffset = 80;
+                const elementPosition = targetElement.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
                 window.scrollTo({
-                    top: targetElement.offsetTop - 80,
+                    top: offsetPosition,
                     behavior: 'smooth'
                 });
             }
@@ -39,12 +62,12 @@ document.addEventListener('DOMContentLoaded', () => {
             const btn = contactForm.querySelector('button');
             const originalText = btn.innerHTML;
             
-            btn.innerHTML = 'Sending...';
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Mengirim...';
             btn.style.opacity = '0.7';
             btn.disabled = true;
 
             setTimeout(() => {
-                btn.innerHTML = 'Message Sent! ✓';
+                btn.innerHTML = 'Pesan Terkirim! ✓';
                 btn.style.backgroundColor = '#2D5A27';
                 btn.style.color = 'white';
                 
@@ -61,24 +84,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Animation on reveal (Simple Intersection Observer)
     const observerOptions = {
-        threshold: 0.1
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
     };
 
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                entry.target.style.opacity = '1';
-                entry.target.style.transform = 'translateY(0)';
+                entry.target.classList.add('active');
+                observer.unobserve(entry.target); // Only animate once
             }
         });
     }, observerOptions);
 
-    // Apply reveal to some elements
-    const revealElements = document.querySelectorAll('.product-card, .about-img, .about-text, .step, .contact-form');
+    // Apply reveal to elements
+    const revealElements = document.querySelectorAll('.product-card, .about-img, .about-text, .step, .contact-form, .stat-item, .feature-card');
     revealElements.forEach(el => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(30px)';
-        el.style.transition = 'all 0.8s cubic-bezier(0.4, 0, 0.2, 1)';
+        el.classList.add('reveal-init'); // Base state defined in JS to avoid flash
         observer.observe(el);
     });
 });

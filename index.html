@@ -1,38 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nusa Coconut Global | Premium Coconut Export & Import</title>
-    <meta name="description" content="Nusa Coconut Global is a leading exporter and importer of premium coconut products from Indonesia. Quality you can trust, sustainability you can feel.">
+    <title>Nusa Coconut Global | Ekspor & Impor Kelapa Premium</title>
+    <meta name="description" content="Nusa Coconut Global adalah eksportir dan importir terkemuka produk kelapa premium dari Indonesia. Kualitas yang dapat Anda percaya, keberlanjutan yang dapat Anda rasakan.">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
 
     <header id="header">
         <div class="container nav-content">
             <a href="#" class="logo">NUSA<span>COCO</span></a>
-            <nav>
+            
+            <nav id="nav-menu">
                 <ul>
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#products">Products</a></li>
-                    <li><a href="#process">Export Process</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#about">Tentang Kami</a></li>
+                    <li><a href="#products">Produk</a></li>
+                    <li><a href="#process">Proses Ekspor</a></li>
+                    <li><a href="#contact">Kontak</a></li>
                 </ul>
             </nav>
-            <a href="#contact" class="cta-button cta-header">Get a Quote</a>
+
+            <div class="header-actions">
+                <a href="#contact" class="cta-button cta-header hide-mobile">Dapatkan Penawaran</a>
+                <button class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
     </header>
 
     <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1528150230181-99bbf7b22162?auto=format&fit=crop&q=80&w=1600');">
         <div class="container">
             <div class="hero-content">
-                <span class="hero-tag">Excellence in Agriculture</span>
-                <h1>Nature's Finest, Exported with Integrity.</h1>
-                <p>Nusa Coconut Global connects the world to the highest quality coconut products sustainably sourced from the heart of tropical Indonesia.</p>
+                <span class="hero-tag">Keunggulan dalam Pertanian</span>
+                <h1>Hasil Alam Terbaik, Diekspor dengan Integritas.</h1>
+                <p>Nusa Coconut Global menghubungkan dunia dengan produk kelapa berkualitas tinggi yang bersumber secara berkelanjutan dari jantung tropis Indonesia.</p>
                 <div class="hero-btns">
-                    <a href="#products" class="cta-button cta-header">Explore Products</a>
-                    <a href="#contact" class="cta-button btn-secondary">Inquiry Now</a>
+                    <a href="#products" class="cta-button cta-header">Jelajahi Produk</a>
+                    <a href="#contact" class="cta-button btn-secondary">Hubungi Sekarang</a>
                 </div>
             </div>
         </div>
@@ -41,45 +51,45 @@
     <section class="products" id="products">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Our Collection</span>
-                <h2>Premium Coconut Derivatives</h2>
-                <p>From culinary essentials to industrial materials, our range of coconut products meets the highest international standards.</p>
+                <span class="section-tag">Koleksi Kami</span>
+                <h2>Turunan Kelapa Premium</h2>
+                <p>Dari kebutuhan kuliner hingga bahan industri, rangkaian produk kelapa kami memenuhi standar internasional tertinggi.</p>
             </div>
 
             <div class="product-grid">
                 <!-- Product 1 -->
                 <div class="product-card">
                     <div class="product-img">
-                        <img src="coconut-oil.jpg" alt="Virgin Coconut Oil">
+                        <img src="coconut-oil.jpg" alt="Minyak Kelapa Murni (VCO)">
                     </div>
                     <div class="product-info">
-                        <h3>Virgin Coconut Oil</h3>
-                        <p>Cold-pressed, unrefined, and nutrient-rich oil perfect for health, beauty, and culinary applications.</p>
-                        <a href="#contact" class="learn-more">Ordering Details</a>
+                        <h3>Minyak Kelapa Murni (VCO)</h3>
+                        <p>Minyak yang dipres dingin, tidak dimurnikan, dan kaya nutrisi, cocok untuk kesehatan, kecantikan, dan aplikasi kuliner.</p>
+                        <a href="#contact" class="learn-more">Detail Pesanan</a>
                     </div>
                 </div>
 
                 <!-- Product 2 -->
                 <div class="product-card">
                     <div class="product-img">
-                        <img src="bristle.jpg" alt="Coconut Fiber bundles">
+                        <img src="bristle.jpg" alt="Serabut Kelapa">
                     </div>
                     <div class="product-info">
-                        <h3>Coconut Bristle & Fiber</h3>
-                        <p>Durable and versatile natural fibers for industrial brushes, mats, and agricultural use.</p>
-                        <a href="#contact" class="learn-more">Ordering Details</a>
+                        <h3>Serat & Serabut Kelapa</h3>
+                        <p>Serat alami yang tahan lama dan serbaguna untuk sikat industri, keset, dan penggunaan pertanian.</p>
+                        <a href="#contact" class="learn-more">Detail Pesanan</a>
                     </div>
                 </div>
 
                 <!-- Product 3 -->
                 <div class="product-card">
                     <div class="product-img">
-                        <img src="copra.jpg" alt="White Copra Grade A">
+                        <img src="copra.jpg" alt="Kopra Putih Grade A">
                     </div>
                     <div class="product-info">
-                        <h3>Premium COPRA</h3>
-                        <p>High-quality dried coconut meat, primarily used for large-scale coconut oil extraction.</p>
-                        <a href="#contact" class="learn-more">Ordering Details</a>
+                        <h3>Kopra Premium</h3>
+                        <p>Daging kelapa kering berkualitas tinggi, terutama digunakan untuk ekstraksi minyak kelapa skala besar.</p>
+                        <a href="#contact" class="learn-more">Detail Pesanan</a>
                     </div>
                 </div>
             </div>
@@ -91,19 +101,51 @@
             <div class="stats-grid">
                 <div class="stat-item">
                     <h3>25+</h3>
-                    <p>Countries Reached</p>
+                    <p>Negara Tujuan</p>
                 </div>
                 <div class="stat-item">
-                    <h3>15k+</h3>
-                    <p>Tons Exported Yearly</p>
+                    <h3>15rb+</h3>
+                    <p>Ton Diekspor Per Tahun</p>
                 </div>
                 <div class="stat-item">
                     <h3>120+</h3>
-                    <p>Trusted Partners</p>
+                    <p>Mitra Terpercaya</p>
                 </div>
                 <div class="stat-item">
                     <h3>99%</h3>
-                    <p>Client Satisfaction</p>
+                    <p>Kepuasan Klien</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Mengapa Memilih Kami</span>
+                <h2>Kualitas Tanpa Kompromi</h2>
+                <p>Kami bangga dengan standar kerja yang tinggi dan hubungan jangka panjang dengan pelanggan kami.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+                    <h4>Kualitas Sertifikasi</h4>
+                    <p>Produk kami memenuhi standar ekspor internasional dengan pengawasan kualitas yang ketat.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                    <h4>Sumber Berkelanjutan</h4>
+                    <p>Mendukung ekosistem lokal dan praktik tani ramah lingkungan.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h4>Logistik Terpercaya</h4>
+                    <p>Jaringan pengiriman luas yang menjamin produk sampai tepat waktu.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+                    <h4>Kemitraan Jangka Panjang</h4>
+                    <p>Kami mengutamakan kepercayaan dan integritas dalam setiap transaksi bisnis.</p>
                 </div>
             </div>
         </div>
@@ -112,15 +154,15 @@
     <section class="about" id="about">
         <div class="container about-inner">
             <div class="about-img">
-                <img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&q=80&w=800" alt="Premium Indonesian Coconut Supply">
+                <img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&q=80&w=800" alt="Pasokan Kelapa Indonesia Premium">
             </div>
             <div class="about-text">
-                <span class="section-tag">Our Story</span>
-                <h2>Rooted in Quality, Driven by Sustainability.</h2>
-                <p>Founded on the lush shores of Indonesia, Nusa Coconut Global began with a simple mission: to bring the versatility and health benefits of coconuts to the global stage without compromising on quality or ethics.</p>
-                <p>We work directly with local farmers, ensuring fair trade and supporting sustainable farming practices that protect our environment for future generations.</p>
+                <span class="section-tag">Kisah Kami</span>
+                <h2>Berakar pada Kualitas, Digerakkan oleh Keberlanjutan.</h2>
+                <p>Didirikan di pesisir subur Indonesia, Nusa Coconut Global berawal dengan misi sederhana: menghadirkan keserbagunaan dan manfaat kesehatan kelapa ke panggung global tanpa mengorbankan kualitas atau etika.</p>
+                <p>Kami bekerja langsung dengan petani lokal, memastikan perdagangan yang adil dan mendukung praktik pertanian berkelanjutan yang melindungi lingkungan kita untuk generasi mendatang.</p>
                 <div class="hero-btns">
-                    <a href="#contact" class="cta-button cta-header">Learn More About Us</a>
+                    <a href="#contact" class="cta-button cta-header">Pelajari Lebih Lanjut</a>
                 </div>
             </div>
         </div>
@@ -129,38 +171,38 @@
     <section class="process" id="process">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Logistics</span>
-                <h2>Seamless Global Delivery</h2>
-                <p>We manage the entire supply chain to ensure your products arrive fresh, safe, and on schedule.</p>
+                <span class="section-tag">Logistik</span>
+                <h2>Pengiriman Global Tanpa Hambatan</h2>
+                <p>Kami mengelola seluruh rantai pasokan untuk memastikan produk Anda tiba dalam keadaan segar, aman, dan sesuai jadwal.</p>
             </div>
 
             <div class="process-steps">
                 <div class="step">
                     <div class="step-icon">1</div>
                     <div class="step-content">
-                        <h4>Selection</h4>
-                        <p>Hand-picking premium coconuts from local farmers.</p>
+                        <h4>Seleksi</h4>
+                        <p>Pemilihan kelapa premium secara manual dari petani lokal.</p>
                     </div>
                 </div>
                 <div class="step">
                     <div class="step-icon">2</div>
                     <div class="step-content">
-                        <h4>Processing</h4>
-                        <p>Hygienic and strictly monitored processing units.</p>
+                        <h4>Pengolahan</h4>
+                        <p>Unit pengolahan yang higienis dan dipantau secara ketat.</p>
                     </div>
                 </div>
                 <div class="step">
                     <div class="step-icon">3</div>
                     <div class="step-content">
-                        <h4>Testing</h4>
-                        <p>Rigorous quality checks for international standards.</p>
+                        <h4>Pengujian</h4>
+                        <p>Pemeriksaan kualitas yang ketat untuk standar internasional.</p>
                     </div>
                 </div>
                 <div class="step">
                     <div class="step-icon">4</div>
                     <div class="step-content">
-                        <h4>Shipping</h4>
-                        <p>Efficient sea and air freight to your destination.</p>
+                        <h4>Pengiriman</h4>
+                        <p>Angkutan laut dan udara yang efisien ke tujuan Anda.</p>
                     </div>
                 </div>
             </div>
@@ -170,29 +212,29 @@
     <section class="contact" id="contact">
         <div class="container contact-inner">
             <div class="contact-text">
-                <span class="section-tag" style="color: var(--accent);">Get in Touch</span>
-                <h2>Ready to Start Your Partnership?</h2>
-                <p>Whether you need a bulk supply or a custom shipping solution, our team is here to assist you with every step of the process.</p>
+                <span class="section-tag" style="color: var(--accent);">Hubungi Kami</span>
+                <h2>Siap untuk Memulai Kemitraan?</h2>
+                <p>Apakah Anda memerlukan pasokan dalam jumlah besar atau solusi pengiriman khusus, tim kami siap membantu Anda di setiap langkah proses.</p>
                 
                 <div class="contact-info">
                     <div class="contact-info-item">
-                        <div class="info-icon">📍</div>
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
                         <div>
-                            <h5>Headquarters</h5>
-                            <p>Jl. Coconut Palm No. 12, Jakarta, Indonesia</p>
+                            <h5>Kantor Pusat</h5>
+                            <p>Jl. Kelapa Sawit No. 12, Jakarta, Indonesia</p>
                         </div>
                     </div>
                     <div class="contact-info-item">
-                        <div class="info-icon">📧</div>
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
                         <div>
-                            <h5>Email Us</h5>
+                            <h5>Email Kami</h5>
                             <p>export@nusacoconut.com</p>
                         </div>
                     </div>
                     <div class="contact-info-item">
-                        <div class="info-icon">📞</div>
+                        <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
                         <div>
-                            <h5>Call Us</h5>
+                            <h5>Telepon</h5>
                             <p>+62 21 555 9876</p>
                         </div>
                     </div>
@@ -201,22 +243,22 @@
 
             <form class="contact-form">
                 <div class="form-group">
-                    <label for="name">Full Name</label>
-                    <input type="text" id="name" placeholder="John Doe" required>
+                    <label for="name">Nama Lengkap</label>
+                    <input type="text" id="name" placeholder="Budi Santoso" required>
                 </div>
                 <div class="form-group">
-                    <label for="email">Work Email</label>
-                    <input type="email" id="email" placeholder="john@company.com" required>
+                    <label for="email">Email Kerja</label>
+                    <input type="email" id="email" placeholder="budi@perusahaan.com" required>
                 </div>
                 <div class="form-group">
-                    <label for="product">Target Product</label>
-                    <input type="text" id="product" placeholder="e.g. Virgin Coconut Oil">
+                    <label for="product">Produk yang Diminati</label>
+                    <input type="text" id="product" placeholder="misal: Minyak Kelapa Murni (VCO)">
                 </div>
                 <div class="form-group">
-                    <label for="message">Your Inquiry</label>
-                    <textarea id="message" rows="5" placeholder="Tell us about your requirements..."></textarea>
+                    <label for="message">Pertanyaan Anda</label>
+                    <textarea id="message" rows="5" placeholder="Beritahu kami tentang kebutuhan Anda..."></textarea>
                 </div>
-                <button type="submit" class="cta-button submit-btn">Send Inquiry</button>
+                <button type="submit" class="cta-button submit-btn">Kirim Pertanyaan</button>
             </form>
         </div>
     </section>
@@ -225,40 +267,44 @@
         <div class="container footer-grid">
             <div class="footer-col">
                 <a href="#" class="logo footer-logo">NUSA<span>COCO</span></a>
-                <p style="color: var(--text-muted); margin-top: 20px;">Leading the global export of Indonesia’s finest coconut derivatives with a commitment to quality and ethical sourcing.</p>
+                <p style="color: var(--text-muted); margin-top: 20px;">Memimpin ekspor global turunan kelapa terbaik Indonesia dengan komitmen pada kualitas dan etika sumber daya.</p>
             </div>
             <div class="footer-col">
-                <h4>Company</h4>
+                <h4>Perusahaan</h4>
                 <ul>
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#process">Our Process</a></li>
-                    <li><a href="#">Sustainability</a></li>
-                    <li><a href="#">Careers</a></li>
+                    <li><a href="#about">Tentang Kami</a></li>
+                    <li><a href="#process">Proses Kami</a></li>
+                    <li><a href="#">Keberlanjutan</a></li>
+                    <li><a href="#">Karir</a></li>
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Products</h4>
+                <h4>Produk</h4>
                 <ul>
-                    <li><a href="#">Virgin Coconut Oil</a></li>
-                    <li><a href="#">Coconut Fiber</a></li>
-                    <li><a href="#">Copra</a></li>
-                    <li><a href="#">Desiccated Coconut</a></li>
+                    <li><a href="#">VCO</a></li>
+                    <li><a href="#">Serat Kelapa</a></li>
+                    <li><a href="#">Kopra</a></li>
+                    <li><a href="#">Tepung Kelapa</a></li>
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Support</h4>
+                <h4>Dukungan</h4>
                 <ul>
-                    <li><a href="#contact">Contact Support</a></li>
-                    <li><a href="#">Export Guide</a></li>
-                    <li><a href="#">Privacy Policy</a></li>
-                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#contact">Hubungi Dukungan</a></li>
+                    <li><a href="#">Panduan Ekspor</a></li>
+                    <li><a href="#">Kebijakan Privasi</a></li>
+                    <li><a href="#">Syarat Layanan</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 Nusa Coconut Global. All rights reserved. Designed for Excellence.</p>
+            <p>&copy; 2026 Nusa Coconut Global. Seluruh hak cipta dilindungi. Dirancang untuk Keunggulan.</p>
         </div>
     </footer>
+
+    <a href="https://wa.me/628123456789" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
 
     <script src="main.js"></script>
 </body>

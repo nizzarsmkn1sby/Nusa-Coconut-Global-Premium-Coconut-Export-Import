@@ -262,7 +262,48 @@ nav ul a:hover::after {
     letter-spacing: 1px;
 }
 
-/* About Section */
+/* Features Section */
+.features {
+    padding: var(--section-padding) 0;
+    background-color: var(--bg-cream);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.feature-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid var(--border);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-light);
+}
+
+.feature-icon {
+    font-size: 32px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.feature-card h4 {
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+}
 .about {
     padding: var(--section-padding) 0;
 }
@@ -571,8 +612,78 @@ footer {
     }
 }
 
-/* Mobile Responsive */
+/* Mobile Toggle */
+.mobile-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1001;
+}
+
+.mobile-toggle span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background-color: var(--primary);
+    transition: all 0.3s ease;
+}
+
+/* Updated Responsive Mixins */
 @media (max-width: 992px) {
+    .hide-mobile {
+        display: none !important;
+    }
+
+    .mobile-toggle {
+        display: flex;
+    }
+
+    #nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        height: 100vh;
+        background: var(--bg-cream);
+        box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 1000;
+        padding: 40px;
+    }
+
+    #nav-menu.active {
+        right: 0;
+    }
+
+    #nav-menu ul {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    #nav-menu ul a {
+        font-size: 18px;
+    }
+
+    /* Hamburger Animation to X */
+    .mobile-toggle.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .mobile-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .mobile-toggle.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
     .about-inner, .contact-inner {
         grid-template-columns: 1fr;
         gap: 40px;
@@ -603,22 +714,103 @@ footer {
     .footer-grid {
         grid-template-columns: 1fr 1fr;
     }
-    
-    nav {
-        display: none; /* In real app, add hamburger menu */
-    }
 }
 
 @media (max-width: 768px) {
     :root {
         --section-padding: 60px;
     }
+
+    .hero {
+        padding-top: 60px;
+        height: auto;
+        min-height: 80vh;
+    }
     
     .hero h1 {
-        font-size: 40px;
+        font-size: clamp(32px, 10vw, 48px);
+    }
+
+    .hero p {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .cta-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     }
     
     .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about h2, .section-header h2, .contact h2 {
+        font-size: 32px;
+    }
+}
+
+/* WhatsApp Float */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    z-index: 999;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background-color: #128c7e;
+    color: white;
+}
+
+/* Animations for revealing */
+.reveal-init {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal-init.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Base style overrides for mobile */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .stats-grid {
         grid-template-columns: 1fr;
     }
 }
